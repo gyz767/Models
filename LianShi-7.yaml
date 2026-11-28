@@ -111,10 +111,10 @@ dir: &dir
   {type: select, proxies: [DIRECT, Proxy, 链式总控, 中转1, 中转2, 中转3, 中转4, IEPL节点]}
 
 proxy-groups:
-  - {name: IEPL节点, type: select, include-all: true, filter: "(?i)IEPL", icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true"}
-
   - {name: Proxy, type: select, proxies: [链式总控, 中转1, 中转2, 中转3, 中转4, IEPL节点, DIRECT], icon: "https://ghproxy.inklazy.com/raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/icon/qure/color/Proxy.png"}
   # 自定义策略组
+  - { name: 做主播加微 :CS-2019-1, type: select, proxies: [ DIRECT ], icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/WeChat.png?raw=true" }  
+  - {name: IEPL节点, type: select, include-all: true, filter: "(?i)IEPL", icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true"}  
   - {name: ST-MD, icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true?raw=true", <<: *std}
   - {name: CB-MD, icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true", <<: *std}
   - {name: STM-MD, icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true", <<: *std}
@@ -236,7 +236,7 @@ rule-providers:
 
   tiktok_domain:
     <<: *classical_text
-    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/TikTok/TikTok.list" # 保留原样或更正
+    url: "https://ghproxy.inklazy.com/raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/TikTok/TikTok.list" # 保留原样或更正
 
   # BIGO 规则
   my_custom_list:
