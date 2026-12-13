@@ -119,7 +119,7 @@ proxy-groups:
   # ------------------------------------------
   - { name: 做主播加微 :CS-2019-1, type: select, proxies: [ DIRECT ], icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/WeChat.png?raw=true" }
   - { name: ST-MD, icon: "https://ghproxy.inklazy.com/github.com/gyz767/x-ui-bin/blob/main/ST.png?raw=true", <<: *std }
-  - { name: CB-MD, icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true", <<: *std }
+  - { name: CB-MD, icon: "https://ghproxy.inklazy.com/github.com/gyz767/x-ui-bin/blob/main/CB.png?raw=true", <<: *std }
   - { name: STM-MD, icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true", <<: *std }
   - { name: LJ-MD, icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true", <<: *std }
   - { name: BG-MD, icon: "https://ghproxy.inklazy.com/github.com/Vbaethon/HOMOMIX/blob/main/Icon/Color/Large/Zune.png?raw=true", <<: *std }
